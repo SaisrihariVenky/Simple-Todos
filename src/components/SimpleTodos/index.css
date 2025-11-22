@@ -1,0 +1,45 @@
+.bg {
+  background-color: #ffc2a0;
+  height: auto; /*learnedtechnique */
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .card {
+    padding: 48px;
+    margin-top: 96px;
+    margin-bottom: 96px;
+  }
+}
+
+.headi {
+  font-size: 40px;
+  font-family: Roboto;
+  color: #ff8542;
+  text-align: center;
+  padding: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .headi {
+    font-size: 48px;
+    margin-top: 32px;
+    margin-bottom: 48px;
+  }
+}
+.card {
+  background-color: white;
+  padding: 20px;
+  width: 70vw;
+  height: auto;
+  border-radius: 10px;
+  padding-right: 20px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
